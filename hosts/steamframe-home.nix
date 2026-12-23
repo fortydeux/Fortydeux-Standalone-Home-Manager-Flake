@@ -5,6 +5,7 @@
   imports = [
     ../home-modules/home-commonConfig.nix
     ../home-modules/extra-tools.nix
+    ../home-modules/fun-and-games.nix
   ];
 
   home.username = "steamos";
