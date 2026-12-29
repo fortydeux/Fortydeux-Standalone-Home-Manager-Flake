@@ -392,9 +392,6 @@
     # ranger.enable = true;
     television = {
       enable = true;
-      package = pkgs.television.overrideAttrs (old: {
-        postInstall = builtins.replaceStrings [ "/assets/tv.1" ] [ "/release/assets/tv.1" ] old.postInstall;
-      });
     };
     yazi = {
       enable = true;
