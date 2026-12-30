@@ -16,7 +16,6 @@
     claude-code
     warp
     herdr
-    opencode
     rclone
   ];
 
